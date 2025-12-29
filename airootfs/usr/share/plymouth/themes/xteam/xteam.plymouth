@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=XTeam
+Description=XTeam OS Splash
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/xteam
+ScriptFile=/usr/share/plymouth/themes/xteam/xteam.script
